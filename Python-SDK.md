@@ -107,6 +107,12 @@ Get the user and publication profiles:
 
 ### Posts
 
+You can get the posts from following source:
+1. User
+2. Publication
+3. Top
+4. Tag
+
 ```shell
 >>> user_posts = medium.get_user_posts("enginebai")
 >>> publication_posts = medium.get_publication_posts("dualcores-studio")
